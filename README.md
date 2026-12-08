@@ -1,14 +1,18 @@
-## Hola, soy Carlos González Uribe 👋
+# Hola, soy Carlos González Uribe 👋
 
-**Desarrollador Full Stack y Mobile** de Santiago, Chile. Termino **Ingeniería en Informática en INACAP** (titulación en diciembre de 2026) y antes me titulé de Analista Programador.
+Soy **Ingeniero en Informática y Analista Programador** de Santiago, Chile.
 
-Construyo productos completos, de la base de datos a la app en el teléfono: apps móviles en **Flutter**, aplicaciones web con **React, Next.js y Node.js**, backends con **PostgreSQL, MySQL y Firebase**, y automatizaciones y análisis de datos con **Python, SQL y Power BI**.
+Me gusta desarrollar aplicaciones desde cero, desde pensar cómo resolver un problema hasta diseñar, programar y ver el resultado funcionando. Disfruto tanto del desarrollo web y móvil como de trabajar con datos, automatizar procesos y aprender nuevas tecnologías.
 
-- 🥇 **1.er lugar nacional en Programación Java**, WorldSkills Chile 2023
-- 🥈 **2.º lugar a nivel sede** con mi Proyecto de Título, [CENTINELA](https://github.com/colacaino/centinela-publico)
-- ☁️ AWS Academy Graduate: Machine Learning Foundations y ML for Natural Language Processing
-- 📊 Práctica profesional como Analista de Datos en Atento (SQL, Python, Power BI)
-- 🔎 Busco mi próximo desafío en **desarrollo de software (web y mobile), automatización o análisis de datos**
+Principalmente trabajo con **Flutter, React, Next.js, Node.js, Python y SQL**, aunque siempre estoy explorando nuevas herramientas según lo que necesite cada proyecto.
+
+### Un poco más sobre mí
+
+- 🥇 Primer lugar nacional en Programación Java — WorldSkills Chile 2023.
+- 🥈 Segundo lugar a nivel de sede con CENTINELA, mi proyecto de título.
+- ☁️ Formación en Machine Learning a través de AWS Academy.
+- 📊 Experiencia en análisis de datos durante mi práctica profesional en Atento.
+- 💻 Interesado en el desarrollo de software, la automatización y el análisis de datos.
 
 ### Proyectos destacados
 
