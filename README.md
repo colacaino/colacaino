@@ -17,6 +17,7 @@ Construyo productos completos, de la base de datos a la app en el teléfono: app
 | [**CENTINELA**](https://github.com/colacaino/centinela-publico) | Alertas de emergencia para colegios con app, panel web y botón físico. Proyecto de Título. | Flutter · Kotlin · Firebase · Next.js · ESP32 |
 | [**TaskBoard**](https://github.com/colacaino/taskboard) | Kanban supervisado en tiempo real, con evidencia y aprobación. 174 pruebas. | React · TypeScript · Express · MongoDB · Socket.IO · Expo |
 | [**Jugadores**](https://github.com/colacaino/jugadores) | Plataforma de desarrollo futbolístico con cartas coleccionables. | TypeScript · React · Expo · Fastify · PostgreSQL |
+| [**Análisis de cruces de tránsito**](https://github.com/colacaino/analisis-cruces-transito) | Mide con datos si un cambio de semáforo mejoró el tráfico: análisis antes/después y reportes. | Python · Django · pandas · Plotly · PostgreSQL |
 | [**Heyters**](https://github.com/colacaino/heyters) | Batallas de freestyle en vivo con video, votación y pagos. | React · Node.js · PostgreSQL · WebRTC · Mercado Pago |
 | [**¡No se me olvida!**](https://github.com/colacaino/no-se-me-olvida) | App de tareas gamificada con XP, rachas y ranking. | Flutter · PHP · MySQL · GitHub Actions |
 | [**El Castillo Infantil**](https://github.com/colacaino/castillo-infantil-app) | App para la comunidad de una escuela de lenguaje (cliente real). | Flutter · REST API PHP · MariaDB |
