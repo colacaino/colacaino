@@ -9,7 +9,7 @@ Principalmente trabajo con **Flutter, React, Next.js, Node.js, Python y SQL**, a
 ### Un poco más sobre mí
 
 - 🥇 Primer lugar nacional en Programación Java — WorldSkills Chile 2023.
-- 🥈 Segundo lugar a nivel de sede con CENTINELA, mi proyecto de título.
+- 🥈 Segundo lugar a nivel de sede con [CENTINELA](https://github.com/colacaino/centinela-publico), mi proyecto de título.
 - ☁️ Formación en Machine Learning a través de AWS Academy.
 - 📊 Experiencia en análisis de datos durante mi práctica profesional en Atento.
 - 💻 Interesado en el desarrollo de software, la automatización y el análisis de datos.
